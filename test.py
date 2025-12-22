@@ -26,3 +26,6 @@ class RectangleTestCase(unittest.TestCase):
     def test_perimeter_square(self):
         res = perimeter(10, 10)
         self.assertEqual(res, 40)
+
+if __name__ == '__main__':
+    unittest.main(verbosity=2)
